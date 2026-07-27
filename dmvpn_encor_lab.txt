@@ -198,26 +198,3 @@ ip nhrp map 192.168.1.1 10.1.151.1
 ip nhrp map multicast 10.1.151.1
 ip nhrp nhs 192.168.1.1
 exit
-_______________________________________________________
-Routing between the tunnels
-
-R11
-router eigrp 1
-network 192.168.1.0 0.0.0.255
-network 11.11.11.0 0.0.0.255
-
-R12
-router eigrp 1
-network 192.168.1.0 0.0.0.255
-network 12.12.12.0 0.0.0.255
-
-R13
-router eigrp 1
-network 192.168.1.0 0.0.0.255
-network 13.13.13.0 0.0.0.255
-
-R14
-router eigrp 1
-network 192.168.1.0 0.0.0.255
-network 14.14.14.0 0.0.0.255
-
